@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: broken1
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: broken1
+  template:
+    metadata:
+      labels:
+        app: broken1
+    spec:
+      containers:
+      - name: nginx
+        image: nginx
+        ports:
+        - containerPort: 80

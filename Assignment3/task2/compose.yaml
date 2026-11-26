@@ -1,0 +1,10 @@
+services:
+  web:
+    image: zohaibzafar/flask-redis-app:latest
+    ports:
+      - "8000:5000"
+    restart: always
+  redis:
+    image: redis:alpine
+    ports:
+      - "6379:6379"

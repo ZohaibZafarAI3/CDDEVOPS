@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="WlMJnG9EXjwdtmWohfyU">
+    <mxGraphModel dx="793" dy="483" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="340" width="430" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="MySQL pod (mysql-0)" vertex="1">
+          <mxGeometry height="30" width="140" x="250" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="volumeMounts: /var/lib/mysql" vertex="1">
+          <mxGeometry height="30" width="165" x="305" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-14" edge="1" parent="1" source="gzYOW93XAoRnjPz3aHoe-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="gzYOW93XAoRnjPz3aHoe-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="volume &quot;mysql storage&quot;" vertex="1">
+          <mxGeometry height="30" width="150" x="250" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="claimName: mysql-pvc" vertex="1">
+          <mxGeometry height="30" width="140" x="450" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-15" edge="1" parent="1" source="gzYOW93XAoRnjPz3aHoe-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.233;entryY=0.333;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="gzYOW93XAoRnjPz3aHoe-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PersistentVolumeClaim: mysql-pvc  (requests 1Gi, RWO, class &quot;manual&quot;)" vertex="1">
+          <mxGeometry height="30" width="390" x="250" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-18" edge="1" parent="1" source="gzYOW93XAoRnjPz3aHoe-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.097;entryY=0.167;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="gzYOW93XAoRnjPz3aHoe-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="bound by Kubernetes (matching size, access mode, class)" vertex="1">
+          <mxGeometry height="30" width="335" x="305" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PersistentVolume: mysql-pv  (1Gi, RWO, class &quot;manual&quot;, Retain)" vertex="1">
+          <mxGeometry height="30" width="360" x="250" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-21" edge="1" parent="1" source="gzYOW93XAoRnjPz3aHoe-16" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.103;exitY=0.9;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.114;entryY=-0.1;entryDx=0;entryDy=0;entryPerimeter=0;" target="gzYOW93XAoRnjPz3aHoe-20" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="280" as="sourcePoint" />
+            <mxPoint x="440" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="hostPath: /mnt/data/mysql on node minikube-m02" vertex="1">
+          <mxGeometry height="30" width="270" x="260" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="gzYOW93XAoRnjPz3aHoe-24" edge="1" parent="1" source="gzYOW93XAoRnjPz3aHoe-20" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.119;entryY=0.033;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.117;exitY=1.033;exitDx=0;exitDy=0;exitPerimeter=0;" target="gzYOW93XAoRnjPz3aHoe-22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="290" as="sourcePoint" />
+            <mxPoint x="180" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
